@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="assets/icon.png" alt="Vshu" width="84" />
 
@@ -9,30 +9,28 @@
 <p>
   <a href="https://vshu.dev"><img src="https://img.shields.io/badge/Website-vshu.dev-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website: vshu.dev" /></a>
   <a href="https://github.com/vishu6213/vshu-releases/releases/latest"><img src="https://img.shields.io/github/v/release/vishu6213/vshu-releases?style=for-the-badge&color=111111&label=Latest%20Release" alt="Latest Release" /></a>
-  <a href="https://github.com/vishu6213/vshu/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/vishu6213/vshu/ci.yml?branch=master&style=for-the-badge&label=CI" alt="CI Status" /></a>
   <a href="https://vshu.dev"><img src="https://img.shields.io/badge/License-MIT-111111?style=for-the-badge" alt="License: MIT" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2011%2F10-111111?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows" />
 </p>
 
 <p>
-  Run <strong>Claude Code</strong>, <strong>Codex</strong>, <strong>OpenCode</strong>, <strong>Gemini</strong>, <strong>Antigravity</strong>, and other AI coding agents side by side â€” each in its own isolated <strong>Git worktree</strong>, paired with an interactive PTY terminal, built-in browser, visual diff reviewer, bottom-center App Rail Dock, and a 60 FPS Obsidian Liquid Glass UI.
+  Run <strong>Claude Code</strong>, <strong>Codex</strong>, <strong>OpenCode</strong>, <strong>Gemini</strong>, <strong>Antigravity</strong>, and other AI coding agents side by side — each in its own isolated <strong>Git worktree</strong>, paired with an interactive PTY terminal, built-in browser, visual diff reviewer, bottom-center App Rail Dock, and a 60 FPS Obsidian Liquid Glass UI.
 </p>
 
 <p>
-  <a href="https://vshu.dev"><strong>Visit vshu.dev</strong></a> Â·
-  <a href="https://github.com/vishu6213/vshu-releases/releases/latest"><strong>Download Windows Installer</strong></a> Â·
-  <a href="#live-feature-demos"><strong>Live Feature Demos</strong></a> Â·
-  <a href="#vshu-mobile--chrome-extension"><strong>Mobile &amp; Browser</strong></a> Â·
-  <a href="#screenshots"><strong>Screenshots</strong></a> Â·
-  <a href="#building-from-source-windows"><strong>Build from Source</strong></a>
+  <a href="https://vshu.dev"><strong>Visit vshu.dev</strong></a> ·
+  <a href="https://github.com/vishu6213/vshu-releases/releases/latest"><strong>Download Windows Installer</strong></a> ·
+  <a href="#live-feature-demos"><strong>Live Feature Demos</strong></a> ·
+  <a href="#vshu-mobile--chrome-extension"><strong>Mobile &amp; Browser</strong></a> ·
+  <a href="#screenshots"><strong>Screenshots</strong></a>
 </p>
 
 <br />
 
-<img src="assets/vshu-hero-showcase.gif" alt="Vshu Live Tour â€” Obsidian Liquid Glass UI, Workspaces, Source Control, Settings & Plugins" width="900" />
+<img src="assets/vshu-hero-showcase.gif" alt="Vshu Live Tour — Obsidian Liquid Glass UI, Workspaces, Source Control, Settings & Plugins" width="900" />
 
 <br />
-<sub><i>Live interactive tour of Vshu on Windows â€” Obsidian Liquid Glass landing, worktree diffs, 60 FPS settings &amp; bundled theme plugins.</i></sub>
+<sub><i>Live interactive tour of Vshu on Windows — Obsidian Liquid Glass landing, worktree diffs, 60 FPS settings &amp; bundled theme plugins.</i></sub>
 
 </div>
 
@@ -40,14 +38,14 @@
 
 ## Live Feature Demos
 
-> Every clip below is an animated walkthrough of Vshu's core workflows â€” engineered for fast, parallel AI coding.
+> Every clip below is an animated walkthrough of Vshu's core workflows — engineered for fast, parallel AI coding.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Parallel AI Agents &amp; Worktrees</h3>
       <img src="assets/demos/parallel-agents.gif" alt="Parallel AI agents across isolated Git worktrees in Vshu" width="100%" />
-      <p>Run Claude Code, Codex, Gemini, and OpenCode concurrently â€” each in its own isolated Git worktree with live sidebar status.</p>
+      <p>Run Claude Code, Codex, Gemini, and OpenCode concurrently — each in its own isolated Git worktree with live sidebar status.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Native Chat + Interactive PTY</h3>
@@ -101,12 +99,12 @@
   <tr>
     <td width="55%" valign="top">
       <h3>Vshu Mobile Companion (Android APK)</h3>
-      <p>Pair your Android phone over LAN or Tailscale with an instant QR code from <strong>Settings â†’ Mobile</strong>. Monitor running agents, review diffs, approve tool calls, and reply to chats from anywhere.</p>
+      <p>Pair your Android phone over LAN or Tailscale with an instant QR code from <strong>Settings → Mobile</strong>. Monitor running agents, review diffs, approve tool calls, and reply to chats from anywhere.</p>
       <ul>
-        <li><strong>Direct Download</strong> â€” Grab the latest APK from <a href="https://github.com/vishu6213/vshu/releases/tag/mobile-latest"><strong>Vshu Mobile Releases</strong></a>.</li>
-        <li><strong>Instant QR Pairing</strong> â€” Scan once to connect securely via encrypted relay or local network.</li>
-        <li><strong>Live Session Sync</strong> â€” Read streaming terminal &amp; Native Chat updates in real time.</li>
-        <li><strong>Push Notifications</strong> â€” Get alerted the moment an agent finishes or needs approval.</li>
+        <li><strong>Direct Download</strong> — Grab the latest APK from <a href="https://github.com/vishu6213/vshu/releases/tag/mobile-latest"><strong>Vshu Mobile Releases</strong></a>.</li>
+        <li><strong>Instant QR Pairing</strong> — Scan once to connect securely via encrypted relay or local network.</li>
+        <li><strong>Live Session Sync</strong> — Read streaming terminal &amp; Native Chat updates in real time.</li>
+        <li><strong>Push Notifications</strong> — Get alerted the moment an agent finishes or needs approval.</li>
       </ul>
     </td>
     <td width="45%" align="center">
@@ -115,7 +113,7 @@
   </tr>
 </table>
 
-- **Vshu Chrome Extension (`chrome-extension/`)** â€” Drive your live Chrome browser with visual cursor feedback, DOM inspection, and WebSocket handshake security via `vshu chrome`.
+- **Vshu Chrome Extension (`chrome-extension/`)** — Drive your live Chrome browser with visual cursor feedback, DOM inspection, and WebSocket handshake security via `vshu chrome`.
 
 ---
 
@@ -123,24 +121,24 @@
 
 | Agent                                           | Native Chat | PTY Terminal | Account &amp; Usage Tracking |
 | :---------------------------------------------- | :---------: | :----------: | :--------------------------: |
-| **Claude Code** (`claude`)                      |     âœ…      |      âœ…      |              âœ…              |
-| **OpenAI Codex** (`codex`)                      |     âœ…      |      âœ…      |              âœ…              |
-| **Google Gemini CLI** (`gemini`)                |     âœ…      |      âœ…      |              âœ…              |
-| **Antigravity** (`agy`)                         |     âœ…      |      âœ…      |     âœ… (1-Click Install)     |
-| **OpenCode** (`opencode`)                       |     âœ…      |      âœ…      |              âœ…              |
-| **GitHub Copilot** (`copilot`)                  |     âœ…      |      âœ…      |              âœ…              |
-| **Cursor / Kimi / Goose / MiMo / Qwen / Devin** |     âœ…      |      âœ…      |        Auto-detected         |
+| **Claude Code** (`claude`)                      |     ✅      |      ✅      |              ✅              |
+| **OpenAI Codex** (`codex`)                      |     ✅      |      ✅      |              ✅              |
+| **Google Gemini CLI** (`gemini`)                |     ✅      |      ✅      |              ✅              |
+| **Antigravity** (`agy`)                         |     ✅      |      ✅      |     ✅ (1-Click Install)     |
+| **OpenCode** (`opencode`)                       |     ✅      |      ✅      |              ✅              |
+| **GitHub Copilot** (`copilot`)                  |     ✅      |      ✅      |              ✅              |
+| **Cursor / Kimi / Goose / MiMo / Qwen / Devin** |     ✅      |      ✅      |        Auto-detected         |
 
 ---
 
 ## Core Capabilities
 
-- **Parallel AI Agents** â€” Run multiple agents concurrently in isolated Git worktrees with live sidebar status indicators.
-- **Worktree-First Git &amp; Diff Review** â€” Create, switch, and clean up Git worktrees; review unified diffs, annotate lines inline, commit with AI, and open PRs.
-- **Bottom-Center App Rail Dock** â€” Enabled by default for instant switching between Workspaces, Tasks, Automations, Mobile, and Settings.
-- **Obsidian Liquid Glass &amp; 60 FPS Scrolling** â€” True-black OLED aesthetic with GPU-composited floating glass islands, specular highlights, and virtualized scrolling.
-- **Built-in Browser &amp; Visual Inspector** â€” Test `localhost` apps side-by-side with agents and automate browser workflows via `vshu browser` or `vshu chrome`.
-- **One-Click In-App Updates** â€” Check and apply SHA-512 verified releases directly from **Settings â†’ General**.
+- **Parallel AI Agents** — Run multiple agents concurrently in isolated Git worktrees with live sidebar status indicators.
+- **Worktree-First Git &amp; Diff Review** — Create, switch, and clean up Git worktrees; review unified diffs, annotate lines inline, commit with AI, and open PRs.
+- **Bottom-Center App Rail Dock** — Enabled by default for instant switching between Workspaces, Tasks, Automations, Mobile, and Settings.
+- **Obsidian Liquid Glass &amp; 60 FPS Scrolling** — True-black OLED aesthetic with GPU-composited floating glass islands, specular highlights, and virtualized scrolling.
+- **Built-in Browser &amp; Visual Inspector** — Test `localhost` apps side-by-side with agents and automate browser workflows via `vshu browser` or `vshu chrome`.
+- **One-Click In-App Updates** — Check and apply SHA-512 verified releases directly from **Settings → General**.
 
 ---
 
@@ -165,14 +163,13 @@
 
 Download the latest Windows installer (`Vshu-<version>-windows-setup.exe`) from [**vshu.dev**](https://vshu.dev) or [**GitHub Releases**](https://github.com/vishu6213/vshu-releases/releases/latest).
 
-- **Per-user NSIS installer** â€” Installs cleanly into `%LOCALAPPDATA%\Programs\vshu` with Start Menu and Desktop shortcuts (no administrator privileges needed).
-- **Automatic in-app updates** â€” Vshu checks `latest.yml` on GitHub Releases at startup and in **Settings â†’ General â†’ Check for updates**, verifies the SHA-512 digest, downloads delta blocks via `.blockmap`, and restarts cleanly into the new version.
+- **Per-user NSIS installer** — Installs cleanly into `%LOCALAPPDATA%\Programs\vshu` with Start Menu and Desktop shortcuts (no administrator privileges needed).
+- **Automatic in-app updates** — Vshu checks `latest.yml` on GitHub Releases at startup and in **Settings → General → Check for updates**, verifies the SHA-512 digest, downloads delta blocks via `.blockmap`, and restarts cleanly into the new version.
 
-> **Windows SmartScreen:** Builds are not Authenticode code-signed yet, so Windows may prompt _"Windows protected your PC"_ on the first download. Click **More info** â†’ **Run anyway**. In-app updates do not trigger this prompt.
+> **Windows SmartScreen:** Builds are not Authenticode code-signed yet, so Windows may prompt _"Windows protected your PC"_ on the first download. Click **More info** → **Run anyway**. In-app updates do not trigger this prompt.
 
 ---
 
 ## License
 
 Vshu is open-source software licensed under the MIT License.
-
