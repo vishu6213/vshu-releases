@@ -4,7 +4,7 @@
 
 # Vshu
 
-### The Obsidian Liquid Glass IDE for Running Parallel AI Coding Agents
+### The Obsidian Liquid Glass ADE for Running Parallel AI Coding Agents
 
 <p>
   <a href="https://vshu.dev"><img src="https://img.shields.io/badge/Website-vshu.dev-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website: vshu.dev" /></a>
